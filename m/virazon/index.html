@@ -475,15 +475,21 @@
 
     /* DESKTOP SPLIT & EDITORIAL LAYOUT */
     @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .bottom-bar { display: none; }
       .hero {
-        min-height: 92svh;
+        height: 100svh;
+        min-height: 620px;
+        max-height: 820px;
         display: grid;
-        grid-template-columns: 1.12fr 0.88fr;
+        grid-template-columns: 1.08fr 0.92fr;
       }
       .hero-media {
         position: relative;
         grid-column: 1;
         grid-row: 1 / span 2;
+        height: 100%;
+        overflow: hidden;
       }
       .hero-media::after {
         background: linear-gradient(90deg, rgba(7,19,51,0.12) 0%, rgba(7,19,51,0.0) 68%, rgba(7,19,51,0.45) 100%);
@@ -497,8 +503,8 @@
       .hero-content {
         grid-column: 2;
         grid-row: 2;
-        align-self: end;
-        padding: 0 56px 64px;
+        align-self: center;
+        padding: 0 56px 48px;
         max-width: none;
       }
       section.editorial { padding: 88px 0; }
