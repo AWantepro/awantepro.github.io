@@ -1,66 +1,744 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Guappa · Punta del Este</title>
-<script>if(new Date()>=new Date('2027-02-01T00:00:00-03:00')){location.replace('https://awante.wajntraub.ar/');}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-variant-numeric:lining-nums;font-family:'Raleway',-apple-system,sans-serif;background:#EEEDEC;color:#202020;-webkit-font-smoothing:antialiased}
-.note{background:#000000;color:#fff;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;text-align:center;padding:8px 14px;opacity:.92}
-.wrap{max-width:420px;margin:0 auto;padding:0 0 28px}
-.hero{background:#202020;color:#fff;padding:24px 20px 22px}
-.hero h1{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:34px;line-height:1.1}
-.hero .sub{font-size:13px;line-height:1.45;opacity:.88;margin-top:8px}
-.hero .tag{font-size:13px;line-height:1.45;opacity:.75;margin-top:4px}
-.body{padding:16px 16px 0}
-.card{background:#FFFFFF;border:1px solid #DDDAD4;border-radius:16px;padding:18px 18px 16px;margin-bottom:12px}
-.card.primary{background:#F7F6F4;border:1.5px solid #746F64}
-.k{font-size:11px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#5E5A52}
-.card h2{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:23px;line-height:1.18;margin-top:4px;color:#000000}
-.card p{font-size:14px;line-height:1.48;margin-top:7px;color:#202020}
-.btn{display:block;margin-top:14px;background:#000000;color:#fff;text-decoration:none;text-align:center;font-weight:600;font-size:14.5px;border-radius:12px;padding:14px 16px;min-height:48px}
-.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
-.qbtn{display:flex;align-items:center;justify-content:center;background:#FFFFFF;border:1px solid #DDDAD4;border-radius:12px;color:#000000;text-decoration:none;font-size:13.5px;font-weight:600;min-height:46px;padding:10px}
-.foot{margin:18px 16px 0;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.65);border:1px dashed #746F64;font-size:12.5px;line-height:1.5;color:#5E5A52;text-align:center}
-.foot a{color:#000000;font-weight:700;text-decoration:underline}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Guappa — Punta del Este</title>
+  <script>
+    (function () {
+      if (new Date() >= new Date('2027-02-01T00:00:00-03:00')) {
+        window.location.replace('https://awante.wajntraub.ar/');
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --stone: #F4F1EC;
+      --stone-deep: #EAE4DB;
+      --ink: #181817;
+      --taupe: #746F64;
+      --gold: #C99A5B;
+      --gold-soft: rgba(201, 154, 91, 0.22);
+      --line: rgba(24, 24, 23, 0.14);
+      --line-light: rgba(244, 241, 236, 0.22);
+      --serif: 'Playfair Display', Georgia, serif;
+      --sans: 'Raleway', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      background: var(--stone);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-weight: 400;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--stone);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      padding-bottom: 84px;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+
+    /* HERO MOBILE-FIRST FULL-BLEED */
+    .hero {
+      position: relative;
+      min-height: 90svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      background: var(--ink);
+      color: var(--stone);
+    }
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 62%;
+    }
+    .hero-media::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg,
+          rgba(24, 24, 23, 0.56) 0%,
+          rgba(24, 24, 23, 0.08) 28%,
+          rgba(24, 24, 23, 0.14) 52%,
+          rgba(24, 24, 23, 0.78) 82%,
+          rgba(24, 24, 23, 0.94) 100%);
+    }
+    .hero-top {
+      position: relative;
+      z-index: 2;
+      padding: max(22px, env(safe-area-inset-top)) 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 10px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: rgba(244, 241, 236, 0.76);
+    }
+    .hero-top .dot {
+      display: inline-block;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+      vertical-align: middle;
+      margin: 0 8px;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 24px 36px;
+      max-width: 560px;
+    }
+    .hero-kicker {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0 0 10px;
+      font-weight: 500;
+    }
+    .hero-title {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(3.15rem, 13.5vw, 4.4rem);
+      line-height: 0.98;
+      letter-spacing: -0.01em;
+      margin: 0 0 12px;
+      color: #FAF7F2;
+    }
+    .hero-sub {
+      font-size: 14px;
+      font-weight: 300;
+      letter-spacing: 0.03em;
+      color: rgba(244, 241, 236, 0.86);
+      margin: 0 0 26px;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 28px;
+      background: var(--gold);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      border: 1px solid var(--gold);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .btn-primary:hover { background: #D7AA6E; }
+    .btn-ghost-down {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(244, 241, 236, 0.82);
+      border-bottom: 1px solid rgba(244, 241, 236, 0.35);
+      padding-bottom: 4px;
+    }
+
+    /* EDITORIAL SHELL */
+    .wrap {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    section.editorial {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin: 0 0 14px;
+      font-weight: 500;
+    }
+    .sec-title {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(2rem, 7vw, 2.85rem);
+      line-height: 1.12;
+      margin: 0 0 16px;
+      color: var(--ink);
+    }
+    .lead {
+      font-size: 15px;
+      color: var(--taupe);
+      margin: 0;
+      max-width: 52ch;
+    }
+
+    /* INTERACTIVE RESERVATION BUILDER */
+    .booking-section {
+      background: var(--stone-deep);
+    }
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    .step-label {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin: 0 0 12px;
+      font-weight: 600;
+    }
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .pill {
+      min-height: 44px;
+      padding: 10px 16px;
+      background: transparent;
+      border: 1px solid rgba(24, 24, 23, 0.24);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      transition: all 0.18s ease;
+    }
+    .pill.is-active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--stone);
+    }
+    .pill-guest {
+      min-width: 56px;
+      text-align: center;
+    }
+    .msg-preview {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 18px 0;
+      margin-bottom: 22px;
+    }
+    .msg-preview-label {
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin: 0 0 8px;
+    }
+    .msg-preview-text {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--ink);
+      margin: 0;
+    }
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 52px;
+      padding: 0 28px;
+      background: var(--ink);
+      color: var(--stone);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      border: 1px solid var(--ink);
+      transition: background 0.2s ease;
+    }
+    .btn-wa:hover { background: #2D2C2A; }
+
+    /* SEASON HIGHLIGHTS (HAIRLINE EDITORIAL COLUMNS) */
+    .moments-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+    .moment-item {
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+    .moment-meta {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    .moment-title {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 26px;
+      line-height: 1.18;
+      margin: 0 0 10px;
+    }
+    .moment-desc {
+      font-size: 14.5px;
+      color: var(--taupe);
+      margin: 0 0 16px;
+    }
+    .text-cta {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink);
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 3px;
+    }
+
+    /* FULL-BLEED SECOND PHOTOGRAPH */
+    .interlude {
+      position: relative;
+      width: 100%;
+      background: var(--stone);
+      border-bottom: 1px solid var(--line);
+    }
+    .interlude-figure {
+      margin: 0;
+      width: 100%;
+    }
+    .interlude-figure img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: center;
+    }
+    .interlude-caption {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 16px 24px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--taupe);
+      letter-spacing: 0.04em;
+    }
+
+    /* FINE-DINING MENU LIST */
+    .menu-list {
+      margin: 28px 0 24px;
+      border-top: 1px solid var(--line);
+    }
+    .menu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .menu-name {
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--ink);
+    }
+    .menu-price {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      color: var(--taupe);
+      white-space: nowrap;
+    }
+
+    /* LOCATION & INFO */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    .info-block h3 {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin: 0 0 8px;
+      font-weight: 600;
+    }
+    .info-block p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    /* DISCRETE OWNER FOOTER */
+    .owner-footer {
+      padding: 44px 24px 36px;
+      max-width: 680px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .owner-footer p {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.7;
+      color: var(--taupe);
+    }
+    .owner-footer a {
+      color: var(--ink);
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 1px;
+      font-weight: 500;
+    }
+
+    /* FIXED TRANSLUCENT BOTTOM BAR */
+    .bottom-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      background: rgba(244, 241, 236, 0.86);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid var(--line);
+      padding: 8px 16px max(8px, env(safe-area-inset-bottom));
+    }
+    .bottom-bar-inner {
+      max-width: 560px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .bar-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+      border: 1px solid transparent;
+    }
+    .bar-btn.is-primary {
+      background: var(--ink);
+      color: var(--stone);
+    }
+
+    /* DESKTOP SPLIT & EDITORIAL RHYTHM */
+    @media (min-width: 768px) {
+      .hero {
+        min-height: 92svh;
+        display: grid;
+        grid-template-columns: 1.12fr 0.88fr;
+        background: var(--ink);
+      }
+      .hero-media {
+        position: relative;
+        grid-column: 1;
+        grid-row: 1 / span 2;
+      }
+      .hero-media::after {
+        background: linear-gradient(90deg, rgba(24,24,23,0.12) 0%, rgba(24,24,23,0.0) 70%, rgba(24,24,23,0.35) 100%);
+      }
+      .hero-top {
+        grid-column: 2;
+        grid-row: 1;
+        padding: 36px 56px 0;
+        align-self: start;
+      }
+      .hero-content {
+        grid-column: 2;
+        grid-row: 2;
+        align-self: end;
+        padding: 0 56px 64px;
+        max-width: none;
+      }
+      section.editorial { padding: 88px 0; }
+      .booking-grid {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 64px;
+        align-items: start;
+      }
+      .moments-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+      }
+      .interlude-figure img {
+        max-height: 68vh;
+        aspect-ratio: 21 / 9;
+      }
+      .menu-split {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 64px;
+        align-items: start;
+      }
+      .info-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+      }
+      .btn-wa { width: auto; min-width: 320px; }
+    }
+  </style>
 </head>
 <body>
-<div class="note">Muestra privada para Guappa · hecha por AWante</div>
-<div class="wrap">
+
   <header class="hero">
-    <h1>Guappa</h1>
-    <div class="sub">Rambla entre 27 y 28 · Punta del Este · Todos los días 9:30 a 23:30</div>
-    <div class="tag">Cocina mediterránea con un toque local, frente al Puerto.</div>
+    <div class="hero-media">
+      <img src="./hero.jpg" alt="Deck frente al mar al atardecer con dos tragos en Guappa Punta del Este" fetchpriority="high">
+    </div>
+    <div class="hero-top">
+      <span>Muestra privada <span class="dot"></span> AWante</span>
+      <span>Punta del Este</span>
+    </div>
+    <div class="hero-content">
+      <p class="hero-kicker">Rambla Gral. Artigas · Entre 27 y 28</p>
+      <h1 class="hero-title">Guappa</h1>
+      <p class="hero-sub">Cocina mediterránea, tragos al atardecer y deck sobre el mar.</p>
+      <div class="hero-actions">
+        <a href="#reservar" class="btn-primary">Reservar mesa</a>
+        <a href="#temporada" class="btn-ghost-down">Temporada 2027 ↓</a>
+      </div>
+    </div>
   </header>
-  <main class="body">
-    <section class="card primary">
-  <div class="k">31 de diciembre</div>
-  <h2>Fiesta en la Rambla 2027</h2>
-  <p>Cena, DJ, cotillón y fuegos artificiales frente al mar.</p>
-  <a class="btn" href="https://wa.me/59895526022?text=Hola%20Guappa%2C%20quiero%20recibir%20el%20men%C3%BA%20y%20reservar%20para%20la%20Fiesta%20en%20la%20Rambla%20del%2031%2F12." target="_blank" rel="noopener">Pedir menú y reservar por WhatsApp</a>
-</section><section class="card">
-  <div class="k">Sunsets · Happy hour</div>
-  <h2>2 tragos a elección por $690</h2>
-  <p>Para compartir en el deck mirando el Puerto.</p>
-  <a class="btn" href="https://wa.me/59895526022?text=Hola%20Guappa%2C%20quiero%20reservar%20mesa%20en%20el%20deck%20para%20el%20Sunset%20Happy%20Hour." target="_blank" rel="noopener">Reservar mesa en el deck</a>
-</section><section class="card">
-  <div class="k">Grupos y eventos</div>
-  <h2>Hasta 100 personas</h2>
-  <p>Deck sobre la playa, salón principal o primer piso climatizado.</p>
-  <a class="btn" href="https://wa.me/59895526022?text=Hola%20Guappa%2C%20queremos%20consultar%20por%20un%20grupo%20o%20evento%20y%20recibir%20el%20men%C3%BA." target="_blank" rel="noopener">Consultar menú de grupos</a>
-</section>
-    <div class="quick"><a class="qbtn" href="https://www.guappa.com.uy/menu" target="_blank" rel="noopener">Ver carta 2026</a><a class="qbtn" href="https://www.google.com/maps/search/?api=1&query=Guappa+Punta+del+Este" target="_blank" rel="noopener">Cómo llegar</a></div>
+
+  <main>
+    <section id="reservar" class="editorial booking-section">
+      <div class="wrap booking-grid">
+        <div>
+          <p class="eyebrow">Reserva directa</p>
+          <h2 class="sec-title">Armá tu consulta en dos toques</h2>
+          <p class="lead">Elegí la ocasión y cuántas personas son. Se abre el WhatsApp directo de Guappa con el mensaje listo para enviar.</p>
+        </div>
+
+        <div>
+          <p class="step-label">1 · Ocasión</p>
+          <div class="pill-group" role="group" aria-label="Ocasión">
+            <button type="button" class="pill is-active" data-occasion="Fiesta 31/12">Fiesta 31/12</button>
+            <button type="button" class="pill" data-occasion="Sunset Happy Hour">Sunset Happy Hour</button>
+            <button type="button" class="pill" data-occasion="Mesa en el deck">Mesa en el deck</button>
+            <button type="button" class="pill" data-occasion="Grupo / Evento">Grupo / Evento</button>
+          </div>
+
+          <p class="step-label">2 · Personas</p>
+          <div class="pill-group" role="group" aria-label="Cantidad de personas">
+            <button type="button" class="pill pill-guest" data-guests="2">2</button>
+            <button type="button" class="pill pill-guest is-active" data-guests="4">4</button>
+            <button type="button" class="pill pill-guest" data-guests="6">6</button>
+            <button type="button" class="pill pill-guest" data-guests="8+">8+</button>
+          </div>
+
+          <div class="msg-preview">
+            <p class="msg-preview-label">Mensaje que se abre en WhatsApp</p>
+            <p class="msg-preview-text" id="wa-preview"></p>
+          </div>
+
+          <a id="wa-link" class="btn-wa" href="https://wa.me/59895526022" target="_blank" rel="noopener">
+            Enviar consulta por WhatsApp →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="temporada" class="editorial">
+      <div class="wrap">
+        <p class="eyebrow">En la rambla</p>
+        <h2 class="sec-title">Tres momentos de Guappa</h2>
+        <div class="moments-grid">
+          <article class="moment-item">
+            <p class="moment-meta">31 de diciembre</p>
+            <h3 class="moment-title">Fiesta en la Rambla 2027</h3>
+            <p class="moment-desc">Recibí el año frente al mar con DJ en vivo, cotillón y fuegos artificiales sobre la bahía.</p>
+            <a href="#reservar" class="text-cta" data-preset="Fiesta 31/12">Consultar disponibilidad</a>
+          </article>
+
+          <article class="moment-item">
+            <p class="moment-meta">Al atardecer</p>
+            <h3 class="moment-title">Sunsets en el deck</h3>
+            <p class="moment-desc">Dos tragos a elección por $690 para despedir la tarde con vista directa al mar.</p>
+            <a href="#reservar" class="text-cta" data-preset="Sunset Happy Hour">Reservar para el sunset</a>
+          </article>
+
+          <article class="moment-item">
+            <p class="moment-meta">Eventos privados</p>
+            <h3 class="moment-title">Grupos hasta 100 personas</h3>
+            <p class="moment-desc">Celebraciones, cenas corporativas y mesas largas coordinadas a medida con el equipo del salón.</p>
+            <a href="#reservar" class="text-cta" data-preset="Grupo / Evento">Coordinar evento</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="interlude">
+      <figure class="interlude-figure">
+        <img src="./plato.jpg" alt="Salmón sellado con hierbas e hinojo en cerámica arena" loading="lazy">
+        <figcaption class="interlude-caption">
+          <span>Cocina de mar y producto fresco · Carta 2026</span>
+          <span>Todos los días 9:30 a 23:30</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <section id="carta" class="editorial">
+      <div class="wrap menu-split">
+        <div>
+          <p class="eyebrow">Selección de carta</p>
+          <h2 class="sec-title">Clásicos de la casa</h2>
+          <p class="lead">Sabores de mar servidos desde la mañana hasta la medianoche en el deck y el salón.</p>
+        </div>
+
+        <div>
+          <div class="menu-list">
+            <div class="menu-row">
+              <span class="menu-name">Volcán de salmón</span>
+              <span class="menu-price">UYU 990</span>
+            </div>
+            <div class="menu-row">
+              <span class="menu-name">Fondue de camarones</span>
+              <span class="menu-price">UYU 1.290</span>
+            </div>
+            <div class="menu-row">
+              <span class="menu-name">Pulpo grillé</span>
+              <span class="menu-price">UYU 1.790</span>
+            </div>
+          </div>
+          <a href="https://www.guappa.com.uy/menu" target="_blank" rel="noopener" class="text-cta">Ver carta completa →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="editorial">
+      <div class="wrap info-grid">
+        <div class="info-block">
+          <h3>Dirección</h3>
+          <p>Rambla Gral. Artigas entre 27 y 28, Punta del Este</p>
+        </div>
+        <div class="info-block">
+          <h3>Horarios</h3>
+          <p>Todos los días de 9:30 a 23:30</p>
+        </div>
+        <div class="info-block">
+          <h3>Cómo llegar</h3>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=Guappa+Rambla+Gral+Artigas+entre+27+y+28+Punta+del+Este" target="_blank" rel="noopener" class="text-cta">Abrir en Google Maps →</a></p>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="foot">
-    Muestra real armada con lo que hoy mueven en Instagram. Si querés el archivo para subirlo o que lo deje conectado a tu dominio, <a href="https://wa.me/5491154687647?text=Hola%20Ariana%2C%20vi%20la%20muestra%20de%20Guappa%20y%20quiero%20charlarlo." target="_blank" rel="noopener">escribime por WhatsApp</a>.
+
+  <footer class="owner-footer">
+    <p>Muestra privada armada por AWante con lo que hoy mueven en Instagram. Si querés el archivo para tu equipo o que la deje conectada a tu dominio, <a href="https://wa.me/5491154687647?text=Hola%20Ariana%2C%20vi%20la%20muestra%20de%20Guappa%20y%20quiero%20conversar." target="_blank" rel="noopener">escribime</a>.</p>
   </footer>
-</div>
+
+  <nav class="bottom-bar" aria-label="Accesos rápidos">
+    <div class="bottom-bar-inner">
+      <a href="#reservar" class="bar-btn is-primary">Reservar</a>
+      <a href="https://www.guappa.com.uy/menu" target="_blank" rel="noopener" class="bar-btn">Carta</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Guappa+Rambla+Gral+Artigas+entre+27+y+28+Punta+del+Este" target="_blank" rel="noopener" class="bar-btn">Cómo llegar</a>
+    </div>
+  </nav>
+
+  <script>
+    (function () {
+      const PHONE = '59895526022';
+      let occasion = 'Fiesta 31/12';
+      let guests = '4';
+
+      const previewEl = document.getElementById('wa-preview');
+      const linkEl = document.getElementById('wa-link');
+      const occasionBtns = document.querySelectorAll('[data-occasion]');
+      const guestBtns = document.querySelectorAll('[data-guests]');
+      const presetLinks = document.querySelectorAll('[data-preset]');
+
+      function buildMessage() {
+        const peopleText = guests === '8+' ? 'un grupo de 8 o más personas' : guests + ' personas';
+        if (occasion === 'Fiesta 31/12') {
+          return 'Hola Guappa, quiero consultar disponibilidad y detalles para la Fiesta en la Rambla 31/12 para ' + peopleText + '.';
+        }
+        if (occasion === 'Sunset Happy Hour') {
+          return 'Hola Guappa, quiero reservar mesa para el Sunset Happy Hour (2 tragos $690) para ' + peopleText + '.';
+        }
+        if (occasion === 'Grupo / Evento') {
+          return 'Hola Guappa, quiero consultar para organizar un grupo o evento privado para ' + peopleText + '.';
+        }
+        return 'Hola Guappa, quiero reservar una mesa en el deck para ' + peopleText + '.';
+      }
+
+      function render() {
+        const msg = buildMessage();
+        previewEl.textContent = '“' + msg + '”';
+        linkEl.href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg);
+      }
+
+      occasionBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          occasion = btn.dataset.occasion;
+          occasionBtns.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+          render();
+        });
+      });
+
+      guestBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          guests = btn.dataset.guests;
+          guestBtns.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+          render();
+        });
+      });
+
+      presetLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          const target = link.dataset.preset;
+          occasionBtns.forEach(function (b) {
+            if (b.dataset.occasion === target) b.click();
+          });
+        });
+      });
+
+      render();
+    })();
+  </script>
 </body>
 </html>
