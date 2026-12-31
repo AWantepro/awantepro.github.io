@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /m/
+Disallow: /p/
 
-Sitemap: https://awantepro.github.io/sitio/sitemap.xml
+Sitemap: https://awante.wajntraub.ar/sitemap.xml

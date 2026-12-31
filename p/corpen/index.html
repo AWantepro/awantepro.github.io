@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Avance comercial para Corpen S.A. · AWante</title>
+  <script>
+    (function () {
+      if (new Date() >= new Date('2027-02-05T00:00:00-03:00')) {
+        window.location.replace('https://awante.wajntraub.ar/');
+      }
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2311100F'/%3E%3Crect x='2' y='2' width='60' height='60' fill='none' stroke='%23EADDC2' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia, serif' font-weight='700' font-size='26' fill='%23F0EDE1'%3EAW%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #11100F;
+      --bg-elev: #171614;
+      --bg-card: #1C1A17;
+      --ink: #F2EFE9;
+      --muted: #A9A297;
+      --sand: #EADDC2;
+      --line: rgba(234, 221, 194, 0.16);
+      --line-strong: rgba(234, 221, 194, 0.36);
+      --ok: #84CC9C;
+      --sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --mono: 'JetBrains Mono', monospace;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    /* HEADER */
+    .top-header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(17, 16, 15, 0.96);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(10px);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: 16px;
+    }
+    .wordmark {
+      display: inline-flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .wordmark-main {
+      display: flex;
+      align-items: baseline;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+    .wm-aw { color: var(--sand); }
+    .wm-ante { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 28px; margin-left: 1px; }
+    .header-badge {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border: 1px solid var(--sand);
+      background: var(--sand);
+      color: #11100F;
+      white-space: nowrap;
+      transition: background-color .18s ease, color .18s ease, border-color .18s ease;
+    }
+    .btn:hover { background: var(--ink); border-color: var(--ink); }
+    .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+    .btn-ghost:hover { background: var(--bg-card); border-color: var(--sand); color: var(--sand); }
+
+    /* HERO */
+    .hero {
+      padding: 52px 0 44px;
+      border-bottom: 1px solid var(--line);
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--sand);
+      margin-bottom: 18px;
+    }
+    .kicker::before { content: ""; width: 22px; height: 1px; background: var(--sand); }
+    h1 {
+      font-size: clamp(1.95rem, 3.6vw, 3rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      max-width: 22ch;
+      margin-bottom: 16px;
+    }
+    h1 em { font-family: var(--serif); font-style: italic; font-weight: 600; color: var(--sand); }
+    .hero-sub {
+      font-size: 1.02rem;
+      color: var(--muted);
+      max-width: 62ch;
+      margin-bottom: 26px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* SECTION */
+    .section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    .section-kicker {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--sand);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .section-h2 {
+      font-size: clamp(1.45rem, 2.4vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+    .section-desc { color: var(--muted); max-width: 64ch; margin-bottom: 28px; font-size: 0.96rem; }
+
+    /* 3 FINDINGS GRID */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+    .card {
+      background: var(--bg-elev);
+      padding: 28px 24px;
+    }
+    .card-num {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.65rem;
+      color: var(--sand);
+      line-height: 1;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; }
+    .card p { font-size: 0.91rem; color: var(--muted); line-height: 1.55; }
+
+    /* INTERACTIVE DEMO */
+    .demo-shell {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+    .demo-left, .demo-right {
+      background: var(--bg-elev);
+      padding: 28px;
+    }
+    .demo-right { background: #141311; display: flex; flex-direction: column; justify-content: space-between; }
+    .step-group { margin-bottom: 22px; }
+    .step-label {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--sand);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      padding: 9px 14px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--line-strong);
+      transition: all .15s ease;
+    }
+    .chip:hover { border-color: var(--sand); }
+    .chip.is-active { background: var(--sand); color: #11100F; border-color: var(--sand); }
+
+    .preview-box {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .preview-tag {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ok);
+      margin-bottom: 12px;
+      display: block;
+    }
+    .preview-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(234, 221, 194, 0.09);
+      font-size: 0.88rem;
+    }
+    .preview-row:last-child { border-bottom: none; }
+    .preview-row span { color: var(--muted); }
+    .preview-row strong { color: var(--ink); text-align: right; }
+    .rrhh-note {
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-left: 2px solid var(--sand);
+      padding-left: 12px;
+      line-height: 1.5;
+    }
+
+    /* BROCHURE PREVIEW */
+    .brochure-strip {
+      margin-top: 24px;
+      border: 1px solid var(--line);
+      background: var(--bg-elev);
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 4fr 8fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .brochure-pages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .page-mini {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      padding: 12px;
+      font-size: 0.82rem;
+    }
+    .page-mini span {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--sand);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .page-mini strong { display: block; font-size: 0.85rem; margin-bottom: 2px; }
+
+    /* DELIVERABLES & CTA */
+    .cta-box {
+      border: 1px solid var(--line-strong);
+      background: var(--bg-elev);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .deliv-list { list-style: none; margin-top: 14px; }
+    .deliv-list li {
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(234, 221, 194, 0.09);
+      font-size: 0.92rem;
+      display: flex;
+      gap: 10px;
+    }
+    .deliv-list li::before { content: "—"; color: var(--sand); font-family: var(--mono); }
+    .cta-right {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      border-left: 1px solid var(--line);
+      padding-left: 28px;
+    }
+    .cta-right p { font-size: 0.88rem; color: var(--muted); }
+
+    footer {
+      padding: 28px 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-row a { color: var(--sand); border-bottom: 1px solid var(--line-strong); }
+
+    @media (max-width: 860px) {
+      .grid-3, .demo-shell, .brochure-strip, .cta-box { grid-template-columns: 1fr; }
+      .brochure-pages { grid-template-columns: 1fr 1fr; }
+      .cta-right { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 20px; }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 16px; }
+      .header-badge { display: none; }
+      .hero { padding: 36px 0 32px; }
+      .section { padding: 36px 0; }
+      .demo-left, .demo-right, .cta-box { padding: 20px; }
+      .brochure-pages { grid-template-columns: 1fr; }
+      .hero-actions .btn, .cta-right .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="top-header">
+    <div class="container header-inner">
+      <a href="https://awante.wajntraub.ar/" class="wordmark" aria-label="AWante">
+        <span class="wordmark-main"><span class="wm-aw">AW</span><span class="wm-ante">ante</span></span>
+      </a>
+      <span class="header-badge">Documento privado · Corpen S.A.</span>
+      <a class="btn" href="mailto:ariana@wajntraub.ar?subject=Consulta%20alcance%20y%20valor%20%E2%80%94%20Corpen%20S.A.">
+        Responder por correo →
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="kicker">Avance preparado para Corpen S.A. · corpen.com.ar</div>
+        <h1>Sitio corporativo, cotizador guiado y <em>brochure comercial</em> en 15 días.</h1>
+        <p class="hero-sub">
+          Revisé el sitio actual de Corpen S.A. en computadora y celular. Abajo te dejo los tres puntos concretos que hoy frenan pedidos de presupuesto y una muestra interactiva de cómo quedaría resuelto el canal comercial.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#demo">Probar muestra del cotizador ↓</a>
+          <a class="btn btn-ghost" href="mailto:ariana@wajntraub.ar?subject=Consulta%20alcance%20y%20valor%20%E2%80%94%20Corpen%20S.A.">
+            Pedir alcance y valor cerrado
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="diagnostico">
+      <div class="container">
+        <span class="section-kicker">01 / Revisión actual de corpen.com.ar</span>
+        <h2 class="section-h2">Tres trabas concretas hoy visibles en el sitio</h2>
+        <p class="section-desc">
+          Corpen S.A. opera desde 2008 en mantenimiento edilicio corporativo e industrial, pero el sitio actual no acompaña ese respaldo frente a gerencias de compras o administración.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>Portada tapada al abrir</h3>
+            <p>El cartel de carga (<em>LOADING</em>) queda superpuesto sobre el titular principal tanto en computadora como en celular, dificultando la lectura apenas ingresa una empresa.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>Presupuestos sin guía ni filtro</h3>
+            <p>El formulario actual es una caja genérica (con etiqueta duplicada en el campo Empresa) que no recoge tipo de inmueble ni modalidad antes de responder, y convive con enlaces internos sin página.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>Sin brochure PDF para compras</h3>
+            <p>Cuando un gerente pide antecedentes para comparar proveedores o armar carpeta de licitación, hoy no tiene una presentación comercial descargable lista para reenviar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="demo">
+      <div class="container">
+        <span class="section-kicker">02 / Avance funcional interactivo</span>
+        <h2 class="section-h2">Cómo recibiría Corpen S.A. cada pedido de presupuesto</h2>
+        <p class="section-desc">
+          Tocá las opciones abajo para probar el flujo que vería un gerente de compras o mantenimiento desde su celular. Llega ordenado para cotizar, separado de postulaciones laborales.
+        </p>
+
+        <div class="demo-shell">
+          <div class="demo-left">
+            <div class="step-group">
+              <span class="step-label">Paso 1 · Servicio requerido</span>
+              <div class="chip-row" data-group="servicio">
+                <button type="button" class="chip is-active" data-val="Mantenimiento edilicio integral">Mantenimiento integral</button>
+                <button type="button" class="chip" data-val="Instalaciones eléctricas e iluminación">Eléctrica e iluminación</button>
+                <button type="button" class="chip" data-val="Plomería, sanitarios y gas">Plomería y gas</button>
+                <button type="button" class="chip" data-val="Remodelación y obra menor">Remodelación / obra</button>
+              </div>
+            </div>
+
+            <div class="step-group">
+              <span class="step-label">Paso 2 · Tipo de inmueble</span>
+              <div class="chip-row" data-group="inmueble">
+                <button type="button" class="chip is-active" data-val="Oficinas corporativas">Oficinas corporativas</button>
+                <button type="button" class="chip" data-val="Planta industrial / depósito">Planta / depósito</button>
+                <button type="button" class="chip" data-val="Cadena comercial / locales">Locales / cadena</button>
+                <button type="button" class="chip" data-val="Edificio / institución">Edificio / institución</button>
+              </div>
+            </div>
+
+            <div class="step-group" style="margin-bottom:0;">
+              <span class="step-label">Paso 3 · Modalidad de contratación</span>
+              <div class="chip-row" data-group="modalidad">
+                <button type="button" class="chip is-active" data-val="Abono mensual preventivo y correctivo">Abono mensual</button>
+                <button type="button" class="chip" data-val="Intervención u obra puntual">Obra / trabajo puntual</button>
+                <button type="button" class="chip" data-val="Licitación / pliego corporativo">Licitación / pliego</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-right">
+            <div>
+              <div class="preview-box">
+                <span class="preview-tag">● Así ingresa a la bandeja comercial de Corpen S.A.</span>
+                <div class="preview-row"><span>Servicio</span><strong id="out-servicio">Mantenimiento edilicio integral</strong></div>
+                <div class="preview-row"><span>Inmueble</span><strong id="out-inmueble">Oficinas corporativas</strong></div>
+                <div class="preview-row"><span>Modalidad</span><strong id="out-modalidad">Abono mensual preventivo y correctivo</strong></div>
+                <div class="preview-row"><span>Destino</span><strong>Comercial / Presupuestos</strong></div>
+              </div>
+              <p class="rrhh-note">
+                <strong>Canal de RRHH separado:</strong> las postulaciones y CVs se derivan a una página propia conectada a planilla de RRHH, manteniendo limpia la bandeja de presupuestos.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="brochure-strip">
+          <div>
+            <span class="section-kicker" style="margin-bottom:6px;">Estructura incluida · Brochure PDF</span>
+            <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:6px;">Presentación comercial lista para reenviar</h3>
+            <p style="font-size:0.88rem;color:var(--muted);">Documento corporativo liviano en PDF para adjuntar en presupuestos y licitaciones, y descargable directo desde la web.</p>
+          </div>
+          <div class="brochure-pages">
+            <div class="page-mini"><span>Pág. 1–2</span><strong>Respaldo y trayectoria</strong>Operación desde 2008, cobertura CABA/GBA y sectores atendidos.</div>
+            <div class="page-mini"><span>Pág. 3–4</span><strong>Servicios y modalidad</strong>Abonos preventivos, guardias, eléctrica, sanitaria y obras.</div>
+            <div class="page-mini"><span>Pág. 5–6</span><strong>Proceso y contacto</strong>Paso a paso de relevamiento técnico y canal directo de cotización.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="entrega" style="border-bottom:none;">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <span class="section-kicker">03 / Alcance cerrado · 15 días</span>
+            <h2 class="section-h2" style="margin-bottom:6px;">Qué queda funcionando al día 15</h2>
+            <ul class="deliv-list">
+              <li>Sitio web corporativo nuevo en <strong>corpen.com.ar</strong>, limpio en computadora y celular</li>
+              <li>Cotizador guiado de presupuestos conectado a correo/planilla + canal RRHH separado</li>
+              <li>Brochure comercial corporativo en PDF listo para cotizaciones y descarga</li>
+            </ul>
+          </div>
+          <div class="cta-right">
+            <p>Si en enero piensan actualizar el sitio y la presentación comercial, respondeme por correo y te paso el detalle exacto y el valor cerrado en un solo mail.</p>
+            <a class="btn" href="mailto:ariana@wajntraub.ar?subject=Consulta%20alcance%20y%20valor%20%E2%80%94%20Corpen%20S.A.&body=Hola%20Ariana%2C%20vi%20el%20avance%20de%20Corpen%20S.A.%20Pasame%20el%20alcance%20y%20el%20valor%20cerrado.">
+              Pedir alcance y valor →
+            </a>
+            <span style="font-family:var(--mono);font-size:11px;color:var(--muted);">ariana@wajntraub.ar · Sin compromiso</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>Preparado por <strong>Ariana Wajntraub</strong> · <a href="https://awante.wajntraub.ar/">awante.wajntraub.ar</a></span>
+      <span>Enlace privado · Vigente durante enero 2027</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const state = {
+        servicio: 'Mantenimiento edilicio integral',
+        inmueble: 'Oficinas corporativas',
+        modalidad: 'Abono mensual preventivo y correctivo'
+      };
+      document.querySelectorAll('.chip-row').forEach(function (group) {
+        const key = group.dataset.group;
+        group.querySelectorAll('.chip').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state[key] = btn.dataset.val;
+            group.querySelectorAll('.chip').forEach(function (b) { b.classList.remove('is-active'); });
+            btn.classList.add('is-active');
+            document.getElementById('out-' + key).textContent = state[key];
+          });
+        });
+      });
+    })();
+  </script>
+  <script>fetch('https://aprobala-app.943ari.workers.dev/ir/awante-b2b-corpen', { mode: 'no-cors', keepalive: true }).catch(function(){});</script>
+</body>
+</html>
